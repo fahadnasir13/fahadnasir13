@@ -50,25 +50,30 @@ $ cat about.txt
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<p align="center">
+<b>Languages</b><br/>
+<img src="https://skillicons.dev/icons?i=py,js,ts,postgres&perline=8" />
+</p>
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,js,ts,postgres&perline=8" /><br/><br/>
+<p align="center">
+<b>AI &amp; Machine Learning</b><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=8" />
+</p>
 
-**AI & Machine Learning**<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=8" /><br/>
-<img src="https://img.shields.io/badge/NLP-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Deep_Learning-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Computer_Vision-00B894?style=flat" height="26" /><br/><br/>
+<p align="center">
+<b>Generative AI, Agents &amp; Core Concepts</b><br/>
+<img src="https://img.shields.io/badge/LLMs-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/RAG-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/NLP-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/Deep_Learning-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/Computer_Vision-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/LangChain-00B894?style=flat&logo=langchain&logoColor=white" height="28" /> <img src="https://img.shields.io/badge/CrewAI-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/LangGraph-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/Vector_Databases-00B894?style=flat" height="28" /> <img src="https://img.shields.io/badge/n8n-00B894?style=flat&logo=n8n&logoColor=white" height="28" />
+</p>
 
-**Generative AI & Agents**<br/>
-<img src="https://img.shields.io/badge/LLMs-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/RAG-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/LangChain-00B894?style=flat&logo=langchain&logoColor=white" height="26" /> <img src="https://img.shields.io/badge/CrewAI-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/LangGraph-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Vector_Databases-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/n8n-00B894?style=flat&logo=n8n&logoColor=white" height="26" /><br/><br/>
+<p align="center">
+<b>Backend &amp; Full Stack</b><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,nodejs,tailwind&perline=8" />
+</p>
 
-**Backend & Full Stack**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,nodejs,tailwind&perline=8" /><br/><br/>
-
-**Tools & Databases**<br/>
+<p align="center">
+<b>Tools &amp; Databases</b><br/>
 <img src="https://skillicons.dev/icons?i=git,docker,mongodb,postgres,supabase,github,vscode&perline=8" />
-
-</div>
+</p>
 
 ---
 
