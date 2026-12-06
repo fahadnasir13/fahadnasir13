@@ -18,7 +18,9 @@
 
 ## 👋 About Me
 
-I'm an **AI Engineer** focused on **LLMs, Agentic AI, RAG and Machine Learning**. I build intelligent systems, autonomous agents and AI-powered applications, and I currently work on **frontier AI training and evaluation** for leading AI projects.
+Hey, I'm **Fahad**, an AI engineer who loves turning ideas into intelligent systems that actually work.
+I build **LLM apps, RAG pipelines and multi-agent workflows**, and I currently work on **frontier AI training and evaluation**.
+Based in Pakistan 🇵🇰, always open to new ideas, collaborations and challenging problems.
 
 ```bash
 $ whoami
@@ -48,46 +50,25 @@ $ cat about.txt
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,js,ts,postgres&perline=8" /><br/><br/>
 
-**AI & Machine Learning**
+**AI & Machine Learning**<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=8" /><br/>
+<img src="https://img.shields.io/badge/NLP-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Deep_Learning-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Computer_Vision-00B894?style=flat" height="26" /><br/><br/>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-00B894?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-00B894?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-00B894?style=for-the-badge)
+**Generative AI & Agents**<br/>
+<img src="https://img.shields.io/badge/LLMs-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/RAG-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/LangChain-00B894?style=flat&logo=langchain&logoColor=white" height="26" /> <img src="https://img.shields.io/badge/CrewAI-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/LangGraph-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/Vector_Databases-00B894?style=flat" height="26" /> <img src="https://img.shields.io/badge/n8n-00B894?style=flat&logo=n8n&logoColor=white" height="26" /><br/><br/>
 
-**Generative AI**
+**Backend & Full Stack**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,nodejs,tailwind&perline=8" /><br/><br/>
 
-![LLMs](https://img.shields.io/badge/LLMs-00B894?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-00B894?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Vector DBs](https://img.shields.io/badge/Vector_Databases-00B894?style=for-the-badge)
+**Tools & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=git,docker,mongodb,postgres,supabase,github,vscode&perline=8" />
 
-**Backend & Full Stack**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Tools & Databases**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+</div>
 
 ---
 
@@ -120,8 +101,8 @@ $ cat about.txt
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=fahadnasir13&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnasir13&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://streak-stats.demolab.com?user=fahadnasir13&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahadnasir13&theme=tokyonight" height="170" />
 
 </div>
 
