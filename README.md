@@ -1,3 +1,19 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Fahad%20Nasir&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20%7C%20Agentic%20AI&descAlignY=58&descSize=20" width="100%" />
+
+<a href="https://github.com/fahadnasir13">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00B894&center=true&vCenter=true&width=600&lines=AI+Engineer;LLM+%26+Agentic+AI+Developer;RAG+%7C+Computer+Vision+%7C+ML" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=fahadnasir13.fahadnasir13&left_color=gray&right_color=00b894&left_text=visitors" />
+<img src="https://img.shields.io/github/followers/fahadnasir13?label=followers&color=00b894" />
+<img src="https://img.shields.io/badge/public_repos-32-00b894" />
+
+</div>
+
 # Hey, I'm Fahad Nasir 👋
 
 ### AI Engineer | LLM Engineer | Agentic AI Developer
